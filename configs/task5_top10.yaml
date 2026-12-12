@@ -1,0 +1,9 @@
+﻿experiment_name: task5_top10_100q
+ground_truth: data/eval/ground_truth.json
+corpus: data/corpus/chunks.jsonl
+results_dir: results
+top_k: 10
+candidate_k: 100
+rrf_k: 60
+
+
